@@ -21,3 +21,5 @@ Sistem Informasi Geografis Sekolah. Proyek praktikum mata kuliah Pemrograman Web
 6. Jalankan `php artisan migrate:fresh --seed`
 7. Jalankan `npm install` lalu `npm run build`
 8. Jalankan `php artisan serve`, lalu buka alamat yang muncul di browser
+
+Catatan: repository ini dipakai untuk latihan Git dan GitHub.
